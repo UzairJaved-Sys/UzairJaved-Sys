@@ -14,7 +14,3 @@ I am an independent researcher focused on the intersection of systems architectu
 ## Research & Publications
 My formal proofs, drafts, and pre-prints are maintained on the [Open Science Framework (OSF)](insert_your_osf_link_here).
 
-*Feel free to reach out via email for research correspondence or technical discussions regarding formal methods.*
-
-[muhammad.uzair.javed.research@gmail.com](mailto:muhammad.uzair.javed.research@gmail.com)
-
